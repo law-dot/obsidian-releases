@@ -79994,5 +79994,12 @@
     "author": "Rahul Gupta",
     "description": "Serve your vault's link graph to AI assistants through a local, read-only MCP endpoint: backlinks, link paths, hubs, orphans and keyword search. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "rrocketter/obsidian-vault-graph"
+  },
+  {
+    "id": "mazi-novel",
+    "name": "码字助手",
+    "author": "law-dot",
+    "description": "长篇小说写作助手：章节树、大纲、角色卡片、关系图谱、伏笔、时间线、组织架构、词条、事件、场景、物品、角色状态时间线、章节元数据分析。",
+    "repo": "law-dot/mazi-obsidian"
   }
 ]
